@@ -2,6 +2,11 @@
 
 Newest version first.
 
+## Version 38 — December 10, 2026
+
+- All Zibbits now have the new pixel-art look.
+- Small fixes.
+
 ## Version 37 — December 10, 2026
 
 - Improvements to how the game checks for updates.
