@@ -2,6 +2,14 @@
 
 Newest version first.
 
+## Version 36 — December 9, 2026
+
+- A new pixel-art look for the Forest and Sea Zibbits.
+- Fixes and improvements in the Forest.
+- The evolution scene now always plays all the way through.
+- A "Report a problem" button for parents in Settings.
+- A "What's New" window for parents that shows what each update brings.
+
 ## Version 21 — December 8, 2026
 
 - New evolution scene with a new song! Watch your Zibbit change into its new form, with Forest, Sea and Sky colors.
