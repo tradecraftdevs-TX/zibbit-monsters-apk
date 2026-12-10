@@ -12,7 +12,6 @@
  "manifestUrl": "https://raw.githubusercontent.com/tradecraftdevs-TX/zibbit-monsters-apk/main/update.json",
  "manifestShareUrl": "https://github.com/tradecraftdevs-TX/zibbit-monsters-apk/blob/main/update.json",
  "notes": {
-  "es": "¡Evolución épica de 58 segundos con la música nueva! El Zibbit se oscurece, la energía lo rodea, cambia de forma, salen cristales y rayos y aparece su nueva forma con su nombre. Colores del Bosque, el Mar y el Cielo. Botón Saltar solo después de verla una vez. Monster Run: Raizo y Zuri corren con cuadros nuevos (Zuri ahora alterna los pies), música nueva de Monster Run.",
-  "en": "Fixed:\n- Forest: the lot building mode art is now kept in a safe folder, so the floor and wall pieces no longer go missing.\n\nImproved:\n- Pixel sprites: 57 Forest Zibbit forms now use pixel-art sprites in the album, home, team and battles.\n- Parents: new \"Report a problem\" button in Settings, behind the parent lock."
+  "en": "New evolution scene with a new song! Watch your Zibbit change into its new form, with Forest, Sea and Sky colors.\nMonster Run: Raizo and Zuri run with new looks, and there is new Monster Run music."
  }
 }
