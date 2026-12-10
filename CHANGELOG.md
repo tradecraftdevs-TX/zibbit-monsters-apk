@@ -2,6 +2,11 @@
 
 Newest version first.
 
+## Version 37 — December 10, 2026
+
+- Improvements to how the game checks for updates.
+- Small fixes.
+
 ## Version 36 — December 9, 2026
 
 - A new pixel-art look for the Forest and Sea Zibbits.
