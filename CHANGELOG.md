@@ -2,6 +2,12 @@
 
 Newest version first.
 
+## Version 40 — December 17, 2026
+
+- The game runs lighter while you explore.
+- It uses less battery.
+- Everything else stays the same.
+
 ## Version 39 — December 16, 2026
 
 - The game runs much smoother on tablets.
