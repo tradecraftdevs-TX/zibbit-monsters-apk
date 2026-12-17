@@ -2,6 +2,15 @@
 
 Newest version first.
 
+## Version 39 — December 16, 2026
+
+- The game runs much smoother on tablets.
+- Battles load faster.
+- The Sea and Sky cabins are bought ready-made.
+- Every house has its garden.
+- New voices.
+- Up to 5 videos a day to earn coins.
+
 ## Version 38 — December 10, 2026
 
 - All Zibbits now have the new pixel-art look.
